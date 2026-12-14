@@ -4,9 +4,10 @@
   "source_email": "support-demo@example.com",
   "action": "triage_ticket",
   "ticket_id": "TKT-9042",
-  "priority": "high",
+  "plan_tier": "enterprise",
   "channel": "email",
-  "category": "billing_api_sync",
+  "subject": "Billing API sync timeout and 429 errors in production",
+  "body": "Our billing sync worker is hitting HTTP 429 and timeout errors during end-of-day reconciliation.",
   "metadata": {
     "environment": "dummy_sandbox",
     "note": "Synthetic support ticket payload only; never store real client PII."

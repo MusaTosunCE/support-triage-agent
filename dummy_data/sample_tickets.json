@@ -1,0 +1,52 @@
+[
+  {
+    "record_id": "ticket-9001",
+    "ticket_id": "TKT-9001",
+    "source_email": "ops@enterprise-example.com",
+    "action": "triage_ticket",
+    "plan_tier": "enterprise",
+    "channel": "webhook",
+    "subject": "URGENT: Production API returning 500 errors and checkout outage",
+    "body": "Our production sync is down with HTTP 500 across all webhook endpoints since 14:00 UTC."
+  },
+  {
+    "record_id": "ticket-9002",
+    "ticket_id": "TKT-9002",
+    "source_email": "security@fintech-example.com",
+    "action": "triage_ticket",
+    "plan_tier": "enterprise",
+    "channel": "email",
+    "subject": "SSO SAML token rotation and unauthorized access alert",
+    "body": "Need immediate assistance rotating our SSO signing key and auditing recent API tokens."
+  },
+  {
+    "record_id": "ticket-9003",
+    "ticket_id": "TKT-9003",
+    "source_email": "ap@midmarket-example.com",
+    "action": "triage_ticket",
+    "plan_tier": "pro",
+    "channel": "email",
+    "subject": "Duplicate invoice charge on December statement",
+    "body": "We were billed twice for invoice INV-4410 and need a refund confirmation."
+  },
+  {
+    "record_id": "ticket-9004",
+    "ticket_id": "TKT-9004",
+    "source_email": "dev@startup-example.com",
+    "action": "triage_ticket",
+    "plan_tier": "starter",
+    "channel": "portal",
+    "subject": "How to configure webhook signature verification in Python?",
+    "body": "Looking for an example snippet showing HMAC-SHA256 verification for incoming events."
+  },
+  {
+    "record_id": "ticket-9005",
+    "ticket_id": "TKT-9001",
+    "source_email": "ops@enterprise-example.com",
+    "action": "triage_ticket",
+    "plan_tier": "enterprise",
+    "channel": "email",
+    "subject": "URGENT: Production API returning 500 errors and checkout outage",
+    "body": "Re-sending same outage ticket from secondary alert channel."
+  }
+]
