@@ -1,0 +1,14 @@
+{
+  "record_id": "ticket-demo-0001",
+  "project": "support-triage-agent",
+  "source_email": "support-demo@example.com",
+  "action": "triage_ticket",
+  "ticket_id": "TKT-9042",
+  "priority": "high",
+  "channel": "email",
+  "category": "billing_api_sync",
+  "metadata": {
+    "environment": "dummy_sandbox",
+    "note": "Synthetic support ticket payload only; never store real client PII."
+  }
+}
